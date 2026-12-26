@@ -2,7 +2,21 @@
 
 # Flutter Apps
 
+- [@aima-beyond-ai/edgeaima](https://github.com/aima-beyond-ai/edgeaima)
 - [@aima-beyond-ai/sora-flutter-vader](https://github.com/aima-beyond-ai/sora-flutter-vader)
+
+---
+
+# Web Apps
+
+- [@aima-beyond-ai/aima-status](https://github.com/aima-beyond-ai/aima-status)
+- [@aima-beyond-ai/aima-web-v2](https://github.com/aima-beyond-ai/aima-web-v2)
+- [@aima-beyond-ai/aimacalls](https://github.com/aima-beyond-ai/aimacalls)
+- [@aima-beyond-ai/aimamusic](https://github.com/aima-beyond-ai/aimamusic)
+- [@aima-beyond-ai/app.aima.chat](https://github.com/aima-beyond-ai/app.aima.chat)
+- [@aima-beyond-ai/Landing-Prototype](https://github.com/aima-beyond-ai/Landing-Prototype)
+- [@aima-beyond-ai/strokai](https://github.com/aima-beyond-ai/strokai)
+- [@aima-beyond-ai/website](https://github.com/aima-beyond-ai/website)
 
 ---
 
@@ -37,7 +51,12 @@
 
 # UNREAL Apps
 
+- [@aima-beyond-ai/the-android-package](https://github.com/aima-beyond-ai/the-android-package)
+- [@aima-beyond-ai/the-iphone-package](https://github.com/aima-beyond-ai/the-iphone-package)
+- [@aima-beyond-ai/unreal-aima-android](https://github.com/aima-beyond-ai/unreal-aima-android)
+- [@aima-beyond-ai/unreal-aima-iphone](https://github.com/aima-beyond-ai/unreal-aima-iphone)
 - [@aima-beyond-ai/unreal-aima-oneplus](https://github.com/aima-beyond-ai/unreal-aima-oneplus)
+- [@aima-beyond-ai/unreal-aima-tablet](https://github.com/aima-beyond-ai/unreal-aima-tablet)
 
 ---
 
@@ -54,6 +73,13 @@
 - [AimaVIEW](https://github.com/aima-beyond-ai/nssm-aima-view) AiMA Brain llm view
 - [AimaWS](https://github.com/aima-beyond-ai/nssm-aima-ws) AiMA Websocket local for Unreal
 - [AimaWSS](https://github.com/aima-beyond-ai/nssm-aima-wss) AiMA Websocket server backend
+
+---
+
+# Plugins/CLI
+
+- [@aima-beyond-ai/aima-claude-skills](https://github.com/aima-beyond-ai/aima-claude-skills)
+- [@aima-beyond-ai/aima-cli](https://github.com/aima-beyond-ai/aima-cli)
 
 ---
 
@@ -80,12 +106,14 @@
 ## Ai
 
 - [@aima-beyond-ai/brain](https://github.com/aima-beyond-ai/brain)
+- [@aima-beyond-ai/intent-prompt](https://github.com/aima-beyond-ai/intent-prompt)
 - [@aima-beyond-ai/openai](https://github.com/aima-beyond-ai/openai)
 - [@aima-beyond-ai/system-prompt](https://github.com/aima-beyond-ai/system-prompt)
 - [@aima-beyond-ai/user-prompt](https://github.com/aima-beyond-ai/user-prompt)
 
 ## Helpers
 
+- [@aima-beyond-ai/apple-connect](https://github.com/aima-beyond-ai/apple-connect)
 - [@aima-beyond-ai/authorization](https://github.com/aima-beyond-ai/authorization)
 - [@aima-beyond-ai/endpoint](https://github.com/aima-beyond-ai/endpoint)
 - [@aima-beyond-ai/env](https://github.com/aima-beyond-ai/env)
@@ -132,10 +160,17 @@
 # Prototypes
 
 - [@aima-beyond-ai/aima-layers-cli](https://github.com/aima-beyond-ai/aima-layers-cli)
+- [@aima-beyond-ai/aimaedge-develop](https://github.com/aima-beyond-ai/aimaedge-develop)
+- [@aima-beyond-ai/app-android-maps](https://github.com/aima-beyond-ai/app-android-maps)
+- [@aima-beyond-ai/arturito](https://github.com/aima-beyond-ai/arturito)
+- [@aima-beyond-ai/clean-architecture](https://github.com/aima-beyond-ai/clean-architecture)
+- [@aima-beyond-ai/computervision_bodyroutine](https://github.com/aima-beyond-ai/computervision_bodyroutine)
 - [@aima-beyond-ai/pr-aima-qdrant](https://github.com/aima-beyond-ai/pr-aima-qdrant)
 - [@aima-beyond-ai/pr-aima-vllm](https://github.com/aima-beyond-ai/pr-aima-vllm)
 - [@aima-beyond-ai/pr-audio-streaming](https://github.com/aima-beyond-ai/pr-audio-streaming)
 - [@aima-beyond-ai/pr-barge-in-android](https://github.com/aima-beyond-ai/pr-barge-in-android)
+- [@aima-beyond-ai/pr-barge-in-iPhone](https://github.com/aima-beyond-ai/pr-barge-in-iPhone)
+- [@aima-beyond-ai/pr-barge-in-livekit](https://github.com/aima-beyond-ai/pr-barge-in-livekit)
 - [@aima-beyond-ai/pr-barge-python-livekit](https://github.com/aima-beyond-ai/pr-barge-python-livekit)
 - [@aima-beyond-ai/pr-digital-human](https://github.com/aima-beyond-ai/pr-digital-human)
 - [@aima-beyond-ai/pr-docker-mariadb](https://github.com/aima-beyond-ai/pr-docker-mariadb)
@@ -144,6 +179,8 @@
 - [@aima-beyond-ai/pr-service-user-geolocation](https://github.com/aima-beyond-ai/pr-service-user-geolocation)
 - [@aima-beyond-ai/pr-user-facts](https://github.com/aima-beyond-ai/pr-user-facts)
 - [@aima-beyond-ai/pr-voice-biometrics](https://github.com/aima-beyond-ai/pr-voice-biometrics)
+- [@aima-beyond-ai/tolkien-user-facts-lambdas](https://github.com/aima-beyond-ai/tolkien-user-facts-lambdas)
+- [@aima-beyond-ai/voicebot](https://github.com/aima-beyond-ai/voicebot)
 
 ---
 
@@ -206,8 +243,11 @@
 - [@aima-beyond-ai/app-brain](https://github.com/aima-beyond-ai/app-brain)
 - [@aima-beyond-ai/app-cvemo](https://github.com/aima-beyond-ai/app-cvemo)
 - [@aima-beyond-ai/app-ear](https://github.com/aima-beyond-ai/app-ear)
+- [@aima-beyond-ai/app-gadgets](https://github.com/aima-beyond-ai/app-gadgets)
+- [@aima-beyond-ai/app-proactive-server](https://github.com/aima-beyond-ai/app-proactive-server)
 - [@aima-beyond-ai/app-server](https://github.com/aima-beyond-ai/app-server)
 - [@aima-beyond-ai/app-view](https://github.com/aima-beyond-ai/app-view)
+- [@aima-beyond-ai/common](https://github.com/aima-beyond-ai/common)
 
 # MAC M4
 
